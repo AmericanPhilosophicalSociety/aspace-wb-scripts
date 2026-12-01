@@ -67,7 +67,7 @@ def CNAIR_culture(input):
                 print(f"{c.VALIDATE_ERROR_PREFIX} CNAIR subject {culture} not in current CSV. CSV may be outdated. If a new term, contact CNAIR.")
         # triggered if culture term has a parent not appearing in input
         except ValueError:
-            print(f"{c.VALIDATE_ERROR_PREFIX} {culture_dict["parent"]}, the parent term of CNAIR subject {culture}, needs to be added.")
+            print(f"{c.VALIDATE_ERROR_PREFIX} {culture_dict['parent']}, the parent term of CNAIR subject {culture}, needs to be added.")
 
 
 def EDTF(input):
